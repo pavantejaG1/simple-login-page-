@@ -1,0 +1,33 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+*.ipr
+
+# Build tool (Maven/Gradle)
+target/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+*.properties.local
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Java class files
+*.class
+
+# Dependency directories
+.libs/
+/lib/
+
+# Spring Boot
+application.properties.override
