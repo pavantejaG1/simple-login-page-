@@ -1,0 +1,27 @@
+<p>login works!!</p>
+
+<!-- <button id="register" (click)="onRegister()">Register</button> -->
+
+<form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="form">
+    <label for="username">Username:</label>
+    <input type="text" id="username" formControlName="username" />
+    <small *ngIf="f['username'].touched && f['username'].errors?.['required']" class="error">
+      Username is required.
+    </small>
+    <small *ngIf="f['username'].touched && f['username'].errors?.['minlength']" class="error">
+      At least 4 characters.
+    </small>
+  
+    <label for="password">Password:</label>
+    <input type="password" id="password" formControlName="password" />
+    <small *ngIf="f['password'].touched && f['password'].errors?.['required']" class="error">
+      Password is required.
+    </small>
+    <small *ngIf="f['password'].touched && f['password'].errors?.['minlength']" class="error">
+      At least 6 characters.
+    </small>
+  
+    <button type="submit" [disabled]="loginForm.invalid">Login</button>
+  </form>
+
+

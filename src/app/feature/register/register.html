@@ -1,0 +1,14 @@
+<p>register works!</p>
+
+<div>
+    <label for="username">Username:</label>
+    <input id="username" [(ngModel)]="username" type="text">
+</div>
+<div>
+    <label for="password">Password:</label>
+    <input id="password" [(ngModel)]="password" type="password">
+</div>
+
+<button id="register" (click)="onRegister()">Register</button>
+
+<button id="login" (click)="goToLogin()">Go to Login</button>
